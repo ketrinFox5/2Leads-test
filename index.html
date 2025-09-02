@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акция Pepsi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reseter.css/1.0.8/reseter.min.css" integrity="sha512-w7sMEM5yzmuVP9ic9zpCLk/+whwrrhkH5g83x0wi5DEPo1y+/JniMmCVfbtjw5JipFpcCb4gyF2xLES6tc+TxA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/index.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="assets/img/Home.svg">
+                    <source media="(min-width: 320px)" srcset="assets/img/Home-mobile.svg">
+                    <img alt="Pepsi Logo" src="assets/img/Home.svg" loading="lazy">
+                </picture>
+            </div>
+            <nav class="nav">
+                <ul class="menu">
+                    <li class="menu-item">
+                        <a href="#">
+                            Акция <img src="assets/img/arrow-down.svg" alt="↓">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="pepsi-quiz">
+        <section class="quiz-content">
+            <div class="container">
+                <div class="content">
+                    <div class="head-mobile">
+                        <h1 class="title">сезонная акция
+                            <span>ОТ PEPSI!</span> 
+                        </h1>
+                        <p class="description">
+                            В течение двух недель каждый, кто зайдет на эту страницу и примет участие в нашем коротком опросе, может получить месячный запас Pepsi совершенно бесплатно! Ответьте на несколько вопросов и получите свой заслуженный подарочный набор.
+                        </p>
+                    </div>
+                    <div class="steps">
+                        <span class="step active" data-step="1">1</span>
+                        <img src="assets/img/icon-separator.svg" alt="-" loading="lazy">
+                        <span class="step" data-step="2">2</span>
+                        <img src="assets/img/icon-separator.svg" alt="-" loading="lazy">
+                        <span class="step" data-step="3">3</span>
+                        <img src="assets/img/icon-separator.svg" alt="-" loading="lazy">
+                        <span class="step" data-step="4">4</span>
+                    </div>
+                    <div class="quiz active" data-step="1">
+                        <h2 class="quiz-title">Как часто ты пьешь Pepsi?</h2>
+                        <div class="quiz-answers">
+                            <button class="btn">Почти каждый день</button>
+                            <button class="btn">Несколько раз в неделю</button>
+                            <button class="btn">Редко</button>
+                        </div>
+                    </div>
+                    <div class="quiz" data-step="2">
+                        <h2 class="quiz-title">Где ты чаще всего пьешь Pepsi?</h2>
+                        <div class="quiz-answers">
+                            <button class="btn">Дома</button>
+                            <button class="btn">в кафе / ресторане</button>
+                            <button class="btn">в пути</button>
+                        </div>
+                    </div>
+                    <div class="quiz" data-step="3">
+                        <h2 class="quiz-title">В каком формате ты предпочитаешь пить Pepsi?</h2>
+                        <div class="quiz-answers">
+                            <button class="btn">банка</button>
+                            <button class="btn">пластиковая бутылка</button>
+                            <button class="btn">стеклянная бутылка</button>
+                        </div>
+                    </div>
+                    <div class="quiz" data-step="4">
+                        <h2 class="quiz-title">Почему ты выбираешь Pepsi?</h2>
+                        <div class="quiz-answers">
+                            <button class="btn">любимый бренд</button>
+                            <button class="btn">Лучше, чем конкуренты</button>
+                            <button class="btn">Идеально подходит к еде</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="assets/img/Home.svg">
+                    <source media="(min-width: 320px)" srcset="assets/img/Home-mobile.svg">
+                    <img alt="Pepsi Logo" src="assets/img/Home.svg">
+                </picture>
+            </div>
+            <ul class="footer-links">
+                <li>
+                    <a href="#">
+                        <img src="assets/img/Icon-fb.svg" alt="Facebook" loading="lazy">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="assets/img/Icon-insta.svg" alt="Instagram"  loading="lazy">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="assets/img/Icon-yt.svg" alt="YouTube" loading="lazy">
+                    </a>
+                </li>
+            </ul>
+            <p>© 2025 Pepsico, Inc.</p>
+        </div>
+    </footer>
+</body>
+</html>
